@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+      Cloudy       0.96      1.00      0.98       186
+       Rainy       0.98      0.98      0.98        60
+       Sunny       1.00      0.91      0.95        45
+       Windy       0.83      0.56      0.67         9
+
+    accuracy                           0.97       300
+   macro avg       0.95      0.86      0.90       300
+weighted avg       0.97      0.97      0.97       300
